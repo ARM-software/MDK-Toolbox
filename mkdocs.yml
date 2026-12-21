@@ -1,5 +1,6 @@
 site_name: MDK-Toolbox Help
 repo_url: https://github.com/ARM-software/MDK-Toolbox
+edit_uri: 'edit/main/docs/'
 nav:
     - MDK-Toolbox: README.md
     - Installation: 01_installation.md
